@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Adebayo Tunmise Grace</h1>
+<h1 align="center">Hi 👋, I'm Tunmise Grace Adebayo</h1>
 <h3 align="center">AI Engineer | Full-Stack Developer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=specialgrace&label=Profile%20views&color=0e75b6&style=flat" alt="specialgrace" /> </p>
